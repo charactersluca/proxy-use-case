@@ -2,4 +2,5 @@
 A collection of real-world proxy use cases, practical guides, and solutions for web scraping, AI automation, social media management, e-commerce, SEO, and digital marketing.
 
 -[2026年8个RARBG替代网站推荐：代理、镜像站与安全访问指南](rarbg-alternatives-2026.md)
--[TikTok无法点赞怎么办？常见原因与解决办法]()
+
+-[TikTok无法点赞怎么办？常见原因与解决办法](https://github.com/charactersluca/proxy-use-case/blob/main/tiktok-likes-not-working.md)
