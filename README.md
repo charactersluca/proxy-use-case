@@ -6,3 +6,5 @@ A collection of real-world proxy use cases, practical guides, and solutions for 
 -[TikTok无法点赞怎么办？常见原因与解决办法](https://github.com/charactersluca/proxy-use-case/blob/main/tiktok-likes-not-working.md)
 
 -[甲骨文云（Oracle Cloud）注册教程：免费套餐、账号申请与常见问题解决](https://github.com/charactersluca/proxy-use-case/blob/main/oracle-cloud-registration-guide.md)
+
+-[韩国代理IP实测：如何注册使用KakaoTalk？](https://github.com/charactersluca/proxy-use-case/blob/main/korean-proxy-kakaotalk-registration.md)
